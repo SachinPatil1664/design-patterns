@@ -1,0 +1,8 @@
+package com.sachin.factory;
+
+public class EmailNotification implements  Notification{
+    @Override
+    public void sendNotification(String message) {
+        System.out.println("Notification sent using email :: message " +message);
+    }
+}
